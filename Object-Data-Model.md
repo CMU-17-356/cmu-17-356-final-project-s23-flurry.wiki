@@ -7,3 +7,10 @@ Record:
   driver_id: String
   slip_score: Number
 ```
+
+User:
+```
+  id: String // unique (PK)
+  name: String
+  is_manager: Boolean // default to false
+```
