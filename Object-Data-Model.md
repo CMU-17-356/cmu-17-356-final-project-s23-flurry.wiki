@@ -1,3 +1,7 @@
+All fields are required unless marked otherwise.
+
+***
+
 Record:
 ```
   id:          String      // unique (PK), only alphanumeric
@@ -27,4 +31,3 @@ Company:
   id:          String      // unique (PK), only alphanumeric
   name:        String
 ```
-  
