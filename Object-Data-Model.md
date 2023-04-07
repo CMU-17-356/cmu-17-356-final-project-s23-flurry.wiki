@@ -1,17 +1,30 @@
 Record:
 ```
-  id:          String      // unique (PK)
-  latitude:    Number      // between -90 and +90
-  longitude:   Number      // between -180 and +180
+  id:          String      // unique (PK), only alphanumeric
+  latitude:    Number      // between -90 and +90 (inclusive)
+  longitude:   Number      // between -180 and +180 (inclusive)
   timestamp:   Date
-  driver_id:   String
-  slip_score:  Number
+  driver_id:   String      // reference to Driver
+  slip_score:  Number      // between 0 and 100 (inclusive)
 ```
 
-User:
+Manager:
 ```
-  id:          String      // unique (PK)
+  id:          String      // unique (PK), only alphanumeric
   name:        String
-  is_manager:  Boolean     // default to false
-  company_id:  String
+  company_id:  String      // reference to Company
 ```
+
+Driver:
+```
+  id:          String      // unique (PK), only alphanumeric
+  name:        String
+  company_id:  String      // reference to Company
+```
+
+Company:
+```
+  id:          String      // unique (PK), only alphanumeric
+  name:        String
+```
+  
