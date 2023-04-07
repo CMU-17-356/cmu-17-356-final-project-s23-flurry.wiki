@@ -13,5 +13,5 @@ User:
   id:          String      // unique (PK)
   name:        String
   is_manager:  Boolean     // default to false
-  company:     String
+  company_id:  String
 ```
