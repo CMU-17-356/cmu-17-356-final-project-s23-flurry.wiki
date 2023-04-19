@@ -11,6 +11,13 @@ Slick road conditions - ice, sleet, rain, and snow - are an invisible threat to 
 
 ## Deployment 
 As of 4/10 https://expo.dev/@flurry-org/flurry-client?serviceType=classic&distribution=expo-go
-
-Scan the link with your device that has the Expo Go app installed. Note that this currently only works with Android. If you have an IOS device, you must download this repo and run it locally with the instructions in the README.
+Android:
+ - Install Expo Go
+ - Open the QR scanner and scan the code at the link above
+IOS (frontend testing for now):
+ - Install Expo Go
+ - Clone this repo locally
+ - Run `npm i` inside the flurry-client directory
+ - Run `npm run start`. Make sure your IOS device and computer are on the same wifi network
+ - Scan the QR code that shows up in the terminal and the app should open in Expo Go
 
