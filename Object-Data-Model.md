@@ -6,7 +6,7 @@
 
 Record:
 ```
-  id:          String      // unique (PK), only alphanumeric
+  id:          String      // unique (PK), only alphanumeric or underscore
   latitude:    Number      // between -90 and +90 (inclusive)
   longitude:   Number      // between -180 and +180 (inclusive)
   timestamp:   Date
@@ -16,20 +16,22 @@ Record:
 
 Manager:
 ```
-  id:          String      // unique (PK), only alphanumeric
+  id:          String      // unique (PK), only alphanumeric or underscore
+  password:    String      // only non-space characters, length between 8 and 16
   name:        String
   company_id:  String      // reference to Company
 ```
 
 Driver:
 ```
-  id:          String      // unique (PK), only alphanumeric
+  id:          String      // unique (PK), only alphanumeric or underscore
+  password:    String      // only non-space characters, length between 8 and 16
   name:        String
   company_id:  String      // reference to Company
 ```
 
 Company:
 ```
-  id:          String      // unique (PK), only alphanumeric
+  id:          String      // unique (PK), only alphanumeric or underscore
   name:        String
 ```
