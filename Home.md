@@ -10,7 +10,7 @@ Slick road conditions - ice, sleet, rain, and snow - are an invisible threat to 
 
 
 ## Deployment 
-As of 4/10 https://expo.dev/@flurry-org/flurry-client?serviceType=classic&distribution=expo-go
+As of 5/3 https://expo.dev/@emmaline01/flurry-client?serviceType=classic&distribution=expo-go
 ### Android:
  - Install Expo Go
  - Open the QR scanner and scan the code at the link above
